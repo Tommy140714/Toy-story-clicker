@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy Story: Playtime Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Andy's Toy Box</h1>
+        <p>Tap the Toy Box to generate Imagination Sparks!</p>
+    </header>
+
+    <main>
+        <section class="game-container">
+            <h2>Imagination Sparks: <span id="score">0</span></h2>
+            <button id="click-btn">🎁 Open Toy Box!</button>
+        </section>
+
+        <section class="shop-container">
+            <h2>Call the Toys</h2>
+            
+            <div class="shop-item">
+                <p><strong>Woody & Buzz</strong> (+1 spark/sec)</p>
+                <button id="buy-woody">Cost: <span id="woody-cost">15</span> Sparks</button>
+            </div>
+
+            <div class="shop-item">
+                <p><strong>Green Army Men</strong> (+5 sparks/sec)</p>
+                <button id="buy-army">Cost: <span id="army-cost">100</span> Sparks</button>
+            </div>
+
+            <div class="shop-item">
+                <p><strong>Slinky Dog</strong> (+25 sparks/sec)</p>
+                <button id="buy-slinky">Cost: <span id="slinky-cost">500</span> Sparks</button>
+            </div>
+
+            <div class="shop-item">
+                <p><strong>Rex</strong> (+100 sparks/sec)</p>
+                <button id="buy-rex">Cost: <span id="rex-cost">3000</span> Sparks</button>
+            </div>
+
+            <div class="shop-item">
+                <p><strong>Bullseye</strong> (+500 sparks/sec)</p>
+                <button id="buy-bullseye">Cost: <span id="bullseye-cost">15000</span> Sparks</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
